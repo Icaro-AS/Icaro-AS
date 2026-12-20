@@ -33,7 +33,7 @@ Bem-vindo ao meu perfil no GitHub! Sou um Engenheiro de Software e IA apaixonado
 
 <div align=center>
   <a href="https://github.com/Icaro-AS">
-  <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Icaro-AS&exclude_repo=github-readme-stats,anuraghazra.github.io"/>
+  <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Icaro-AS&exclude_repo=github-readme-stats.anuraghazra.github.io"/>
 </div>
 
 <br/>
